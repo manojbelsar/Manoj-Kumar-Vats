@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manoj Kumar Vats | Jan Suraaj Party — Arwal, Bihar</title>
+  <meta name="description" content="Official public service and campaign website of Manoj Kumar Vats — Jan Suraaj Party, Arwal, Bihar. Founder & Chairman, Bharti Sanskriti Vikash Mission." />
+  <meta property="og:title" content="Manoj Kumar Vats | Jan Suraaj Party — Arwal, Bihar" />
+  <meta property="og:description" content="Sahi Log, Sahi Soch, Samuhik Prayas — Committed to community dignity, science education & public service." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Poppins + Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              yellow: '#F5C400',
+              yellowDark: '#D9AD00',
+              navy: '#0F172A',
+              slate: '#1E293B',
+              cream: '#FFFDF5'
+            }
+          },
+          fontFamily: {
+            sans: ['Poppins', 'Noto Sans Devanagari', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-white text-brand-slate antialiased selection:bg-brand-yellow selection:text-brand-navy">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-brand-yellow flex items-center justify-center font-extrabold text-brand-navy text-sm shadow-sm">
+          JSP
+        </div>
+        <div class="leading-tight">
+          <div class="font-bold text-brand-navy text-base sm:text-lg" data-en="Manoj Kumar Vats" data-hi="मनोज कुमार वत्स">Manoj Kumar Vats</div>
+          <div class="text-[11px] font-medium text-slate-500 uppercase tracking-wider" data-en="Jan Suraaj Party • Arwal" data-hi="जन सुराज पार्टी • अरवल">Jan Suraaj Party • Arwal</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="#about" class="hover:text-brand-navy transition" data-en="About" data-hi="परिचय">About</a>
+        <a href="#journey" class="hover:text-brand-navy transition" data-en="Journey" data-hi="यात्रा">Journey</a>
+        <a href="#vision" class="hover:text-brand-navy transition" data-en="Vision" data-hi="विज़न">Vision</a>
+        <a href="#work" class="hover:text-brand-navy transition" data-en="On-Ground Work" data-hi="जमीनी कार्य">On-Ground Work</a>
+        <a href="#connect" class="hover:text-brand-navy transition" data-en="Connect" data-hi="जुड़ें">Connect</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="langToggle" class="px-3 py-1.5 rounded-full border border-slate-300 text-xs font-semibold text-brand-navy hover:bg-brand-cream transition" aria-label="Toggle Language">
+          हिन्दी
+        </button>
+        <a href="#connect" class="hidden sm:inline-flex items-center px-4 py-2 rounded-full bg-brand-yellow hover:bg-brand-yellowDark text-brand-navy text-xs sm:text-sm font-bold shadow-sm transition" data-en="Join Campaign" data-hi="अभियान से जुड़ें">
+          Join Campaign
+        </a>
+        <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-navy hover:bg-slate-100" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-3 text-sm font-medium text-slate-700">
+      <a href="#about" class="block hover:text-brand-navy" data-en="About" data-hi="परिचय">About</a>
+      <a href="#journey" class="block hover:text-brand-navy" data-en="Journey" data-hi="यात्रा">Journey</a>
+      <a href="#vision" class="block hover:text-brand-navy" data-en="Vision" data-hi="विज़न">Vision</a>
+      <a href="#work" class="block hover:text-brand-navy" data-en="On-Ground Work" data-hi="जमीनी कार्य">On-Ground Work</a>
+      <a href="#connect" class="block hover:text-brand-navy" data-en="Connect" data-hi="जुड़ें">Connect</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-brand-cream overflow-hidden border-b border-amber-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/25 text-brand-navy text-xs font-bold tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-brand-yellowDark"></span>
+          <span data-en="Sahi Log • Sahi Soch • Samuhik Prayas" data-hi="सही लोग • सही सोच • सामूहिक प्रयास">Sahi Log • Sahi Soch • Samuhik Prayas</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-brand-navy leading-tight" data-en="Committed to community dignity, science education & public service." data-hi="सामुदायिक गरिमा, विज्ञान शिक्षा और जनसेवा के लिए समर्पित।">
+          Committed to community dignity, science education &amp; public service.
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed" data-en="Working with Jan Suraaj Party in Arwal, Bihar to build clean politics, strengthen rural healthcare, empower youth through education, and secure dignity for senior citizens and persons with disabilities." data-hi="अरवल, बिहार में जन सुराज पार्टी के साथ स्वच्छ राजनीति, बेहतर ग्रामीण स्वास्थ्य सेवा, शिक्षा के माध्यम से युवा सशक्तिकरण, और बुजुर्गों व दिव्यांगजनों के सम्मान के लिए कार्यरत।">
+          Working with Jan Suraaj Party in Arwal, Bihar to build clean politics, strengthen rural healthcare, empower youth through education, and secure dignity for senior citizens and persons with disabilities.
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#connect" class="px-6 py-3 rounded-full bg-brand-yellow hover:bg-brand-yellowDark text-brand-navy font-bold text-sm shadow-md transition" data-en="Join as Volunteer" data-hi="कार्यकर्ता के रूप में जुड़ें">
+            Join as Volunteer
+          </a>
+          <a href="#journey" class="px-6 py-3 rounded-full bg-brand-navy hover:bg-slate-800 text-white font-semibold text-sm transition" data-en="View Party Journey" data-hi="पार्टी यात्रा देखें">
+            View Party Journey
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-sm">
+          <div class="absolute -inset-3 rounded-3xl bg-brand-yellow/30 -rotate-2"></div>
+          <div class="relative rounded-2xl overflow-hidden shadow-xl bg-white border border-slate-100">
+            <img src="https://placehold.co/600x720/0F172A/F5C400?text=Manoj+Kumar+Vats" alt="Manoj Kumar Vats" class="w-full h-96 object-cover object-top" />
+            <div class="p-5 bg-white">
+              <div class="font-bold text-brand-navy text-lg" data-en="Manoj Kumar Vats" data-hi="मनोज कुमार वत्स">Manoj Kumar Vats</div>
+              <div class="text-xs text-slate-600 mt-1" data-en="Founder & Chairman, Bharti Sanskriti Vikash Mission (Under the aegis of A.S.M.S)" data-hi="संस्थापक एवं अध्यक्ष, भारती संस्कृति विकास मिशन (A.S.M.S के तत्वावधान में)">
+                Founder &amp; Chairman, Bharti Sanskriti Vikash Mission (Under the aegis of A.S.M.S)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Leadership -->
+  <section id="about" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <div class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2" data-en="Founder & Leadership" data-hi="परिचय एवं नेतृत्व">Founder &amp; Leadership</div>
+        <h2 class="text-3xl font-extrabold text-brand-navy" data-en="Decades of Grassroots Service Across Bihar" data-hi="बिहार भर में दशकों की जमीनी जनसेवा">Decades of Grassroots Service Across Bihar</h2>
+        <p class="text-slate-600 mt-3 leading-relaxed" data-en="Operating under the aegis of A.S.M.S, Manoj Kumar Vats established Bharti Sanskriti Vikash Mission in 2002 to bridge rural healthcare access, social security for senior citizens and persons with disabilities, and applied scientific awareness across Bihar." data-hi="A.S.M.S के तत्वावधान में कार्य करते हुए, मनोज कुमार वत्स ने 2002 में भारती संस्कृति विकास मिशन की स्थापना की, ताकि बिहार में ग्रामीण स्वास्थ्य सेवा, वरिष्ठ नागरिकों व दिव्यांगजनों की सामाजिक सुरक्षा और व्यावहारिक वैज्ञानिक जागरूकता को बढ़ावा दिया जा सके।">
+          Operating under the aegis of A.S.M.S, Manoj Kumar Vats established Bharti Sanskriti Vikash Mission in 2002 to bridge rural healthcare access, social security for senior citizens and persons with disabilities, and applied scientific awareness across Bihar.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="role-card">
+          <div class="font-bold text-brand-navy" data-en="Founder & Chairman" data-hi="संस्थापक एवं अध्यक्ष">Founder &amp; Chairman</div>
+          <div class="text-sm text-slate-600">Bharti Sanskriti Vikash Mission (Under the aegis of A.S.M.S)</div>
+        </div>
+        <div class="role-card">
+          <div class="font-bold text-brand-navy" data-en="World Protection Officer" data-hi="विश्व संरक्षण अधिकारी">World Protection Officer</div>
+          <div class="text-sm text-slate-600">A.S.M.S (Section - 08)</div>
+        </div>
+        <div class="role-card">
+          <div class="font-bold text-brand-navy" data-en="State Resource Person" data-hi="राज्य संसाधन व्यक्ति">State Resource Person</div>
+          <div class="text-sm text-slate-600">Hydroponics, Nature Study &amp; Vermicompost</div>
+        </div>
+        <div class="role-card">
+          <div class="font-bold text-brand-navy" data-en="State Treasurer" data-hi="राज्य कोषाध्यक्ष">State Treasurer</div>
+          <div class="text-sm text-slate-600">Science for Society, Bihar</div>
+        </div>
+        <div class="role-card md:col-span-2">
+          <div class="font-bold text-brand-navy" data-en="District Co-Ordinator" data-hi="जिला समन्वयक">District Co-Ordinator</div>
+          <div class="text-sm text-slate-600">Science for Society, Arwal, Bihar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey at Jan Suraaj Party (Timeline) -->
+  <section id="journey" class="py-16 lg:py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2" data-en="Jan Suraaj Journey" data-hi="जन सुराज यात्रा">Jan Suraaj Journey</div>
+        <h2 class="text-3xl font-extrabold text-brand-navy" data-en="Journey of Manoj Kumar Vats at Jan Suraaj Party" data-hi="जन सुराज पार्टी में मनोज कुमार वत्स की यात्रा">Journey of Manoj Kumar Vats at Jan Suraaj Party</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base" data-en="Key milestones, grassroots meetings, block committee formations, and leadership contributions across Arwal and Bihar." data-hi="अरवल और बिहार में प्रमुख उपलब्धियाँ, जन संवाद, प्रखंड समिति गठन और नेतृत्व योगदान।">
+          Key milestones, grassroots meetings, block committee formations, and leadership contributions across Arwal and Bihar.
+        </p>
+      </div>
+
+      <div class="relative border-l-2 border-brand-yellow pl-6 sm:pl-8 space-y-6 ml-2 sm:ml-4">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">30 June 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Met Prashant Ji at Sheikhpura House and held discussions on education reforms.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">07 July 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Organized a Jan Samvad (public dialogue) at High School Belsar, Kaler, Arwal, honoring former Zila Parishad members, Mukhiyas, Panchayat Samiti members, Ward members, Panchs, freedom fighters, retired teachers, engineers, doctors, businessmen, local leaders, women, and journalists with Angavastram. Hundreds of intellectuals from Arwal participated alongside Patna office representatives Smt. Geeta Pandey, Shri Vijay Singh, Neeti Neha, and Vinod Sharma.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">14 July 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Submitted a detailed report along with the list of 150 founding members from Arwal district to Jan Suraaj's Sutradhar, Prashant Ji.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">25 July 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Attended the Women's Conference (Mahila Sammelan) at Bapu Sabhagar along with 5 women leaders.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">04 August 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Participated in the Jan Suraaj Youth Dialogue (Yuva Samvad) at Bapu Sabhagar with 20 youth.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">06 September 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Played an active role in organizing the Constitution Assembly (Samvidhan Sabha) meeting in Arwal Block (Haibatpur – Aabgila Panchayat, Arwal).</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">07 September 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Played an active role in organizing the Constitution Assembly (Samvidhan Sabha) meeting in Kaler Block (Badi Masjid – Kaler Panchayat).</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">22 September 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Participated in the Constitution Assembly (Samvidhan Sabha) meeting in Karpi Block (Samuday Bhawan, Subedar Bigha, Telpa).</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">29 September 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Received the official nomination letter as a Member of the State Executive Committee (Rajya Karyavahak Samiti). Also provided a free venue at Raj Restaurant, Mehandia for the announcement of names selected from Arwal district for the State Executive Committee.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">02 October 2024</div>
+          <p class="text-sm text-slate-700 mt-1">Attended the Jan Suraaj Foundation Day at Veterinary College, Patna, joining with 100+ supporters traveling in 1 bus, 3 four-wheelers, and 11 motorcycles.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">17 February 2025</div>
+          <p class="text-sm text-slate-700 mt-1">Announced the Kaler Block Committee at Raj Conference Hall, Mehandia. Provided a free venue at Raj Restaurant, Mehandia.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">19 February 2025</div>
+          <p class="text-sm text-slate-700 mt-1">Announced the Karpi Block Committee at Tera, Karpi.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">19 February 2025</div>
+          <p class="text-sm text-slate-700 mt-1">Announced the Kurtha Block Committee at the Government Dak Bungalow in Kurtha.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">21 February 2025</div>
+          <p class="text-sm text-slate-700 mt-1">Announced the Vanshi Block Committee at Kalyanpur Private School, Sonbhadra Vanshi Suryapur.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">22 February 2025</div>
+          <p class="text-sm text-slate-700 mt-1">Announced the Arwal Block Committee at Raj Darbar Marriage Hall, Arwal (provided as a free venue). On the same day, former DGP (IPS) R. K. Mishra Ji appointed Manoj Kumar Vats as the Arwal Vidhan Sabha In-Charge (Prabhari).</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">March 2025</div>
+          <p class="text-sm text-slate-700 mt-1">Honored by Jan Suraaj's Sutradhar, Prashant Ji, for rapid and dedicated work as the Vidhan Sabha In-Charge (Prabhari).</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">11 April 2025</div>
+          <p class="text-sm text-slate-700 mt-1">Reached Gandhi Maidan with hundreds of supporters for the Bihar Badlav Rally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Pillars Vision -->
+  <section id="vision" class="py-16 lg:py-20 bg-brand-cream border-b border-amber-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2" data-en="Jan Suraaj Vision" data-hi="जन सुराज विज़न">Jan Suraaj Vision</div>
+        <h2 class="text-3xl font-extrabold text-brand-navy" data-en="6 Core Pillars for Transformation" data-hi="बदलाव के 6 प्रमुख स्तंभ">6 Core Pillars for Transformation</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="pillar-card">
+          <div class="text-3xl mb-3">📚</div>
+          <h3 class="font-bold text-lg text-brand-navy" data-en="Education & Science" data-hi="शिक्षा एवं विज्ञान">Education &amp; Science</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Quality public schools, practical science awareness, and modern youth guidance." data-hi="गुणवत्तापूर्ण सरकारी स्कूल, व्यावहारिक विज्ञान जागरूकता और युवाओं का सही मार्गदर्शन।">Quality public schools, practical science awareness, and modern youth guidance.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="text-3xl mb-3">💼</div>
+          <h3 class="font-bold text-lg text-brand-navy" data-en="Local Employment" data-hi="स्थानीय रोजगार">Local Employment</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Skill development and grassroots entrepreneurship so youth thrive locally." data-hi="कौशल विकास और स्थानीय उद्यमिता ताकि युवाओं को अपने ही क्षेत्र में अवसर मिलें।">Skill development and grassroots entrepreneurship so youth thrive locally.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="text-3xl mb-3">🏡</div>
+          <h3 class="font-bold text-lg text-brand-navy" data-en="Stopping Migration" data-hi="पलायन मुक्ति">Stopping Migration</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Building an ecosystem where families stay together with dignity and growth." data-hi="ऐसा वातावरण बनाना जहाँ परिवार सम्मान और प्रगति के साथ अपने घर पर रह सकें।">Building an ecosystem where families stay together with dignity and growth.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="text-3xl mb-3">👩‍🎓</div>
+          <h3 class="font-bold text-lg text-brand-navy" data-en="Women Empowerment" data-hi="महिला सशक्तिकरण">Women Empowerment</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Safety, health access, self-help groups, and financial independence." data-hi="सुरक्षा, स्वास्थ्य सुविधा, स्वयं सहायता समूह और आर्थिक आत्मनिर्भरता।">Safety, health access, self-help groups, and financial independence.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="text-3xl mb-3">🌱</div>
+          <h3 class="font-bold text-lg text-brand-navy" data-en="Sustainable Agriculture" data-hi="टिकाऊ कृषि">Sustainable Agriculture</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Promoting hydroponics, vermicompost, fair pricing, and nature-friendly farming." data-hi="हाइड्रोपोनिक्स, वर्मीकम्पोस्ट, उचित मूल्य और प्रकृति-अनुकूल खेती को बढ़ावा।">Promoting hydroponics, vermicompost, fair pricing, and nature-friendly farming.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="text-3xl mb-3">🤝</div>
+          <h3 class="font-bold text-lg text-brand-navy" data-en="Elder & Disability Dignity" data-hi="बुजुर्ग एवं दिव्यांग सम्मान">Elder &amp; Disability Dignity</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Social security, rural healthcare access, and dignified support systems." data-hi="सामाजिक सुरक्षा, ग्रामीण स्वास्थ्य सेवा और सम्मानजनक सहायता प्रणाली।">Social security, rural healthcare access, and dignified support systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- On-Ground Work (Filterable) -->
+  <section id="work" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2" data-en="On-Ground Work" data-hi="जमीनी कार्य">On-Ground Work</div>
+          <h2 class="text-3xl font-extrabold text-brand-navy" data-en="Initiatives & Public Outreach" data-hi="पहल एवं जनसंपर्क">Initiatives &amp; Public Outreach</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2" id="workFilters">
+          <button data-filter="all" class="filter-btn active" data-en="All" data-hi="सभी">All</button>
+          <button data-filter="science" class="filter-btn" data-en="Science & Farming" data-hi="विज्ञान एवं कृषि">Science &amp; Farming</button>
+          <button data-filter="health" class="filter-btn" data-en="Health & Welfare" data-hi="स्वास्थ्य एवं कल्याण">Health &amp; Welfare</button>
+          <button data-filter="samvad" class="filter-btn" data-en="Jan Samvad" data-hi="जन संवाद">Jan Samvad</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6" id="workGrid">
+        <article class="work-card" data-category="science">
+          <span class="badge">Science &amp; Farming</span>
+          <h3 class="font-bold text-lg text-brand-navy mt-3" data-en="Hydroponics & Vermicompost Workshops" data-hi="हाइड्रोपोनिक्स एवं वर्मीकम्पोस्ट कार्यशाला">Hydroponics &amp; Vermicompost Workshops</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Hands-on training programs helping rural farmers and youth adopt low-cost, sustainable farming." data-hi="ग्रामीण किसानों और युवाओं को कम लागत वाली टिकाऊ खेती अपनाने हेतु व्यावहारिक प्रशिक्षण।">Hands-on training programs helping rural farmers and youth adopt low-cost, sustainable farming.</p>
+        </article>
+
+        <article class="work-card" data-category="health">
+          <span class="badge">Health &amp; Welfare</span>
+          <h3 class="font-bold text-lg text-brand-navy mt-3" data-en="Rural Healthcare & Social Security Camps" data-hi="ग्रामीण स्वास्थ्य एवं सामाजिक सुरक्षा शिविर">Rural Healthcare &amp; Social Security Camps</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Connecting senior citizens and persons with disabilities to essential care and entitlements." data-hi="वरिष्ठ नागरिकों और दिव्यांगजनों को आवश्यक स्वास्थ्य देखभाल और सरकारी अधिकारों से जोड़ना।">Connecting senior citizens and persons with disabilities to essential care and entitlements.</p>
+        </article>
+
+        <article class="work-card" data-category="samvad">
+          <span class="badge">Jan Samvad</span>
+          <h3 class="font-bold text-lg text-brand-navy mt-3" data-en="Arwal Village Dialogue (Jan Samvad)" data-hi="अरवल ग्राम संवाद (जन संवाद)">Arwal Village Dialogue (Jan Samvad)</h3>
+          <p class="text-sm text-slate-600 mt-2" data-en="Direct meetings with citizens to listen to local issues in education, roads, and livelihoods." data-hi="शिक्षा, सड़क और आजीविका से जुड़ी स्थानीय समस्याओं को सुनने के लिए नागरिकों के साथ सीधा संवाद।">Direct meetings with citizens to listen to local issues in education, roads, and livelihoods.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer & Grievance Hub -->
+  <section id="connect" class="py-16 lg:py-20 bg-brand-navy text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-extrabold" data-en="Join the Movement or Share Your Issue" data-hi="अभियान से जुड़ें या अपनी समस्या बताएं">Join the Movement or Share Your Issue</h2>
+        <p class="text-slate-300 mt-2 text-sm sm:text-base" data-en="Every strong society starts with collective effort. Reach out directly to Manoj Kumar Vats's team." data-hi="हर मजबूत समाज की शुरुआत सामूहिक प्रयास से होती है। मनोज कुमार वत्स की टीम से सीधे संपर्क करें।">
+          Every strong society starts with collective effort. Reach out directly to Manoj Kumar Vats's team.
+        </p>
+      </div>
+
+      <div class="bg-white text-brand-slate rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <div class="flex gap-2 mb-6 bg-slate-100 p-1 rounded-xl">
+          <button type="button" id="tabVolunteer" onclick="selectTab('volunteer')" class="flex-1 py-2.5 rounded-lg text-sm font-bold bg-brand-yellow text-brand-navy transition" data-en="Join as Volunteer" data-hi="कार्यकर्ता बनें">Join as Volunteer</button>
+          <button type="button" id="tabGrievance" onclick="selectTab('grievance')" class="flex-1 py-2.5 rounded-lg text-sm font-semibold text-slate-600 transition" data-en="Submit Grievance / Suggestion" data-hi="समस्या / सुझाव भेजें">Submit Grievance / Suggestion</button>
+        </div>
+
+        <form id="connectForm" class="space-y-4">
+          <input type="hidden" id="formType" value="volunteer" />
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1" data-en="Full Name" data-hi="पूरा नाम">Full Name</label>
+              <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-yellow text-sm" placeholder="Enter your name" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1" data-en="Phone / WhatsApp Number" data-hi="फ़ोन / व्हाट्सएप नंबर">Phone / WhatsApp Number</label>
+              <input type="tel" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-yellow text-sm" placeholder="+91 9XXXXXXXXX" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1" data-en="Block / Panchayat / Village" data-hi="प्रखंड / पंचायत / गाँव">Block / Panchayat / Village</label>
+            <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-yellow text-sm" placeholder="e.g., Arwal Sadar" />
+          </div>
+
+          <div id="volunteerField">
+            <label class="block text-xs font-semibold text-slate-600 mb-1" data-en="How would you like to contribute?" data-hi="आप किस रूप में योगदान देना चाहते हैं?">How would you like to contribute?</label>
+            <select class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-yellow text-sm">
+              <option>Ground Campaign &amp; Jan Samvad</option>
+              <option>Social Media &amp; Digital Outreach</option>
+              <option>Youth &amp; Science Awareness</option>
+              <option>Rural Health &amp; Volunteer Support</option>
+            </select>
+          </div>
+
+          <div id="grievanceField" class="hidden">
+            <label class="block text-xs font-semibold text-slate-600 mb-1" data-en="Describe your issue or suggestion" data-hi="अपनी समस्या या सुझाव लिखें">Describe your issue or suggestion</label>
+            <textarea rows="3" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-yellow text-sm" placeholder="Write details here..."></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3 rounded-xl bg-brand-yellow hover:bg-brand-yellowDark text-brand-navy font-bold text-sm shadow transition" data-en="Submit Details" data-hi="विवरण भेजें">
+            Submit Details
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-10 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <div class="text-white font-bold text-base">Manoj Kumar Vats</div>
+        <div class="text-xs mt-1">Jan Suraaj Party • Arwal, Bihar | Bharti Sanskriti Vikash Mission</div>
+      </div>
+      <div class="flex items-center gap-6 text-xs">
+        <a href="https://jansuraaj.org" target="_blank" rel="noopener" class="hover:text-brand-yellow transition">Official Jan Suraaj Portal</a>
+        <a href="#home" class="hover:text-brand-yellow transition">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white shadow-lg flex items-center justify-center transition transform hover:scale-105">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .12 5.35.12 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 005.78 1.48h.01c6.58 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.49-8.41zM12.07 21.8h-.01a9.86 9.86 0 01-5.03-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.85 9.85 0 01-1.52-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 012.9 6.99c0 5.46-4.44 9.86-9.89 9.86zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-brand-navy text-white px-6 py-3 rounded-full text-sm font-semibold shadow-xl opacity-0 pointer-events-none transition-all duration-300 z-50">
+    Thank you! Your submission has been received.
+  </div>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
