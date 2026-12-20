@@ -59,7 +59,8 @@
         <a href="#about" class="hover:text-brand-navy transition" data-en="About" data-hi="परिचय">About</a>
         <a href="#journey" class="hover:text-brand-navy transition" data-en="Journey" data-hi="यात्रा">Journey</a>
         <a href="#vision" class="hover:text-brand-navy transition" data-en="Vision" data-hi="विज़न">Vision</a>
-        <a href="#work" class="hover:text-brand-navy transition" data-en="On-Ground Work" data-hi="जमीनी कार्य">On-Ground Work</a>
+        <a href="#gallery" class="hover:text-brand-navy transition" data-en="Gallery" data-hi="गैलरी">Gallery</a>
+        <a href="#appointments" class="hover:text-brand-navy transition" data-en="Appointments" data-hi="नियुक्ति पत्र">Appointments</a>
         <a href="#connect" class="hover:text-brand-navy transition" data-en="Connect" data-hi="जुड़ें">Connect</a>
       </nav>
 
@@ -83,7 +84,8 @@
       <a href="#about" class="block hover:text-brand-navy" data-en="About" data-hi="परिचय">About</a>
       <a href="#journey" class="block hover:text-brand-navy" data-en="Journey" data-hi="यात्रा">Journey</a>
       <a href="#vision" class="block hover:text-brand-navy" data-en="Vision" data-hi="विज़न">Vision</a>
-      <a href="#work" class="block hover:text-brand-navy" data-en="On-Ground Work" data-hi="जमीनी कार्य">On-Ground Work</a>
+      <a href="#gallery" class="block hover:text-brand-navy" data-en="Gallery" data-hi="गैलरी">Gallery</a>
+      <a href="#appointments" class="block hover:text-brand-navy" data-en="Appointments" data-hi="नियुक्ति पत्र">Appointments</a>
       <a href="#connect" class="block hover:text-brand-navy" data-en="Connect" data-hi="जुड़ें">Connect</a>
     </div>
   </header>
@@ -119,7 +121,7 @@
         <div class="relative w-full max-w-sm">
           <div class="absolute -inset-3 rounded-3xl bg-brand-yellow/30 -rotate-2"></div>
           <div class="relative rounded-2xl overflow-hidden shadow-xl bg-white border border-slate-100">
-            <img src="https://placehold.co/600x720/0F172A/F5C400?text=Manoj+Kumar+Vats" alt="Manoj Kumar Vats" class="w-full h-96 object-cover object-top" />
+            <img src="assets/manoj-photo.jpg" alt="Manoj Kumar Vats" class="w-full h-96 object-cover object-top" />
             <div class="p-5 bg-white">
               <div class="font-bold text-brand-navy text-lg" data-en="Manoj Kumar Vats" data-hi="मनोज कुमार वत्स">Manoj Kumar Vats</div>
               <div class="text-xs text-slate-600 mt-1" data-en="Founder & Chairman, Bharti Sanskriti Vikash Mission (Under the aegis of A.S.M.S)" data-hi="संस्थापक एवं अध्यक्ष, भारती संस्कृति विकास मिशन (A.S.M.S के तत्वावधान में)">
@@ -328,40 +330,156 @@
     </div>
   </section>
 
-  <!-- On-Ground Work (Filterable) -->
-  <section id="work" class="py-16 lg:py-20 bg-white">
+  <!-- Photo Gallery Section -->
+  <section id="gallery" class="py-16 lg:py-20 bg-white border-t border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-        <div>
-          <div class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2" data-en="On-Ground Work" data-hi="जमीनी कार्य">On-Ground Work</div>
-          <h2 class="text-3xl font-extrabold text-brand-navy" data-en="Initiatives & Public Outreach" data-hi="पहल एवं जनसंपर्क">Initiatives &amp; Public Outreach</h2>
-        </div>
-
-        <div class="flex flex-wrap gap-2" id="workFilters">
-          <button data-filter="all" class="filter-btn active" data-en="All" data-hi="सभी">All</button>
-          <button data-filter="science" class="filter-btn" data-en="Science & Farming" data-hi="विज्ञान एवं कृषि">Science &amp; Farming</button>
-          <button data-filter="health" class="filter-btn" data-en="Health & Welfare" data-hi="स्वास्थ्य एवं कल्याण">Health &amp; Welfare</button>
-          <button data-filter="samvad" class="filter-btn" data-en="Jan Samvad" data-hi="जन संवाद">Jan Samvad</button>
-        </div>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2" data-en="Photo Gallery" data-hi="फोटो गैलरी">Photo Gallery</div>
+        <h2 class="text-3xl font-extrabold text-brand-navy" data-en="Moments from the Journey" data-hi="यात्रा की कुछ झलकियाँ">Moments from the Journey</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base" data-en="Highlights from Jan Samvad meetings, rallies, block committee formations, and community outreach across Arwal and Bihar." data-hi="अरवल और बिहार में जन संवाद सभाओं, रैलियों, प्रखंड समिति गठन और जनसंपर्क कार्यक्रमों की झलकियाँ।">
+          Highlights from Jan Samvad meetings, rallies, block committee formations, and community outreach across Arwal and Bihar.
+        </p>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6" id="workGrid">
-        <article class="work-card" data-category="science">
-          <span class="badge">Science &amp; Farming</span>
-          <h3 class="font-bold text-lg text-brand-navy mt-3" data-en="Hydroponics & Vermicompost Workshops" data-hi="हाइड्रोपोनिक्स एवं वर्मीकम्पोस्ट कार्यशाला">Hydroponics &amp; Vermicompost Workshops</h3>
-          <p class="text-sm text-slate-600 mt-2" data-en="Hands-on training programs helping rural farmers and youth adopt low-cost, sustainable farming." data-hi="ग्रामीण किसानों और युवाओं को कम लागत वाली टिकाऊ खेती अपनाने हेतु व्यावहारिक प्रशिक्षण।">Hands-on training programs helping rural farmers and youth adopt low-cost, sustainable farming.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-01.jpg', 'Welcoming Prashant Kishor Ji')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-01.jpg" alt="Welcoming Prashant Kishor Ji" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Welcoming Prashant Kishor Ji" data-hi="प्रशांत किशोर जी का स्वागत एवं अभिनंदन">Welcoming Prashant Kishor Ji</div>
+            <p class="text-xs text-slate-600 mt-1">Felicitation and bouquet presentation during a Jan Suraaj gathering.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-02.jpg', 'First Jan Samvad in Arwal (7 July 2024)')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-02.jpg" alt="First Jan Samvad in Arwal (7 July 2024)" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="First Jan Samvad in Arwal (7 July 2024)" data-hi="जिला में जन सुराज संवाद की पहली सभा — बेलसार (7 जुलाई 2024)">First Jan Samvad in Arwal (7 July 2024)</div>
+            <p class="text-xs text-slate-600 mt-1">First Jan Suraaj Samvad meeting organized at Belsar, Arwal.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-03.jpg', 'Jan Suraaj Foundation Day (2 Oct 2024)')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-03.jpg" alt="Jan Suraaj Foundation Day (2 Oct 2024)" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Jan Suraaj Foundation Day (2 Oct 2024)" data-hi="जन सुराज स्थापना अधिवेशन (2 अक्टूबर 2024)">Jan Suraaj Foundation Day (2 Oct 2024)</div>
+            <p class="text-xs text-slate-600 mt-1">Attended the Foundation Day Convention in Patna with hundreds of intellectuals.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-04.jpg', 'Constitution Assembly (Samvidhan Sabha)')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-04.jpg" alt="Constitution Assembly (Samvidhan Sabha)" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Constitution Assembly (Samvidhan Sabha)" data-hi="संविधान सभा आयोजन में सहभागिता">Constitution Assembly (Samvidhan Sabha)</div>
+            <p class="text-xs text-slate-600 mt-1">Active role in organizing Samvidhan Sabha meetings across Arwal blocks.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-05.jpg', 'Formation of All 5 Block Committees')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-05.jpg" alt="Formation of All 5 Block Committees" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Formation of All 5 Block Committees" data-hi="पांचों प्रखंड कमिटियों की घोषणा">Formation of All 5 Block Committees</div>
+            <p class="text-xs text-slate-600 mt-1">Declared block committees in Karpi, Kaler, Arwal, Vanshi, and Kurtha.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-06.jpg', 'Bihar Badlav Rally (11 April 2025)')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-06.jpg" alt="Bihar Badlav Rally (11 April 2025)" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Bihar Badlav Rally (11 April 2025)" data-hi="बिहार बदलाव रैली (11 अप्रैल 2025)">Bihar Badlav Rally (11 April 2025)</div>
+            <p class="text-xs text-slate-600 mt-1">Strong participation with supporters at Gandhi Maidan, Patna.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-07.jpg', 'Honored for Vidhan Sabha Leadership')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-07.jpg" alt="Honored for Vidhan Sabha Leadership" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Honored for Vidhan Sabha Leadership" data-hi="उत्कृष्ट कार्य हेतु सम्मान">Honored for Vidhan Sabha Leadership</div>
+            <p class="text-xs text-slate-600 mt-1">Honored at the state level for dedicated work as Arwal Vidhan Sabha In-Charge.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-08.jpg', 'Leading Bihar Badlav Yatra')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-08.jpg" alt="Leading Bihar Badlav Yatra" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Leading Bihar Badlav Yatra" data-hi="बिहार बदलाव यात्रा का नेतृत्व">Leading Bihar Badlav Yatra</div>
+            <p class="text-xs text-slate-600 mt-1">Direct outreach and marches connecting with communities across villages.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-09.jpg', 'Jan Suraaj Udghosh Yatra')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-09.jpg" alt="Jan Suraaj Udghosh Yatra" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Jan Suraaj Udghosh Yatra" data-hi="जन सुराज उद्घोष यात्रा का नेतृत्व">Jan Suraaj Udghosh Yatra</div>
+            <p class="text-xs text-slate-600 mt-1">Leading public meetings and grassroots dialogues during the Udghosh Yatra.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card group cursor-pointer" onclick="openLightbox('assets/gallery/gallery-10.jpg', 'Organizational Expansion Meetings')">
+          <div class="overflow-hidden rounded-xl bg-slate-100 border border-slate-200">
+            <img src="assets/gallery/gallery-10.jpg" alt="Organizational Expansion Meetings" class="w-full h-64 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 px-1">
+            <div class="font-bold text-sm text-brand-navy" data-en="Organizational Expansion Meetings" data-hi="संगठन विस्तार सभाएँ">Organizational Expansion Meetings</div>
+            <p class="text-xs text-slate-600 mt-1">Keynote speaker across hundreds of meetings strengthening the party organization.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Appointments & Letters Section -->
+  <section id="appointments" class="py-16 lg:py-20 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2" data-en="Official Recognition" data-hi="आधिकारिक मान्यता">Official Recognition</div>
+        <h2 class="text-3xl font-extrabold text-brand-navy" data-en="Appointment Letters & Official Documents" data-hi="नियुक्ति पत्र एवं आधिकारिक दस्तावेज़">Appointment Letters &amp; Official Documents</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base" data-en="Official letters from Jan Suraaj Party confirming Manoj Kumar Vats's leadership responsibilities." data-hi="मनोज कुमार वत्स की नेतृत्व जिम्मेदारियों की पुष्टि करने वाले जन सुराज पार्टी के आधिकारिक पत्र।">
+          Official letters from Jan Suraaj Party confirming Manoj Kumar Vats's leadership responsibilities.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Letter 1: 12 April 2026 -->
+        <article class="letter-card">
+          <div class="overflow-hidden rounded-xl border border-slate-200 bg-white">
+            <img src="assets/appointment-letter-2026.webp" alt="Jan Suraaj Party Appointment Letter - 12 April 2026" class="w-full h-auto object-contain cursor-pointer hover:scale-[1.01] transition" onclick="openLightbox(this.src, this.alt)" />
+          </div>
+          <div class="mt-5 space-y-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="badge" data-en="12 April 2026" data-hi="12 अप्रैल 2026">12 April 2026</span>
+              <span class="text-xs font-medium text-slate-500">Reg. No: 56/087/2022-23/PPS-I</span>
+            </div>
+            <h3 class="font-bold text-lg text-brand-navy" data-en="State Advisory Committee Member — Magadh Region" data-hi="राज्य सलाहकार समिति सदस्य — मगध क्षेत्र">State Advisory Committee Member — Magadh Region</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-en="Issued by Manoj Kumar Bharti (State President, Jan Suraaj Party), appointing Shri Manoj Vats as a Member of the State Advisory Committee for the Magadh Region in recognition of his dedication to the Bihar Navnirman Abhiyan." data-hi="मनोज कुमार भारती (प्रदेश अध्यक्ष, जन सुराज पार्टी) द्वारा जारी, बिहार नवनिर्माण अभियान के प्रति उनके समर्पण को देखते हुए श्री मनोज वत्स को मगध क्षेत्र के राज्य सलाहकार समिति के सदस्य के रूप में नियुक्त किया गया।">
+              Issued by Manoj Kumar Bharti (State President, Jan Suraaj Party), appointing Shri Manoj Vats as a Member of the State Advisory Committee for the Magadh Region in recognition of his dedication to the Bihar Navnirman Abhiyan.
+            </p>
+          </div>
         </article>
 
-        <article class="work-card" data-category="health">
-          <span class="badge">Health &amp; Welfare</span>
-          <h3 class="font-bold text-lg text-brand-navy mt-3" data-en="Rural Healthcare & Social Security Camps" data-hi="ग्रामीण स्वास्थ्य एवं सामाजिक सुरक्षा शिविर">Rural Healthcare &amp; Social Security Camps</h3>
-          <p class="text-sm text-slate-600 mt-2" data-en="Connecting senior citizens and persons with disabilities to essential care and entitlements." data-hi="वरिष्ठ नागरिकों और दिव्यांगजनों को आवश्यक स्वास्थ्य देखभाल और सरकारी अधिकारों से जोड़ना।">Connecting senior citizens and persons with disabilities to essential care and entitlements.</p>
-        </article>
-
-        <article class="work-card" data-category="samvad">
-          <span class="badge">Jan Samvad</span>
-          <h3 class="font-bold text-lg text-brand-navy mt-3" data-en="Arwal Village Dialogue (Jan Samvad)" data-hi="अरवल ग्राम संवाद (जन संवाद)">Arwal Village Dialogue (Jan Samvad)</h3>
-          <p class="text-sm text-slate-600 mt-2" data-en="Direct meetings with citizens to listen to local issues in education, roads, and livelihoods." data-hi="शिक्षा, सड़क और आजीविका से जुड़ी स्थानीय समस्याओं को सुनने के लिए नागरिकों के साथ सीधा संवाद।">Direct meetings with citizens to listen to local issues in education, roads, and livelihoods.</p>
+        <!-- Letter 2: 30 September 2024 -->
+        <article class="letter-card">
+          <div class="overflow-hidden rounded-xl border border-slate-200 bg-white">
+            <img src="assets/appointment-letter-2024.webp" alt="Jan Suraaj Party Appointment Letter - 30 September 2024" class="w-full h-auto object-contain cursor-pointer hover:scale-[1.01] transition" onclick="openLightbox(this.src, this.alt)" />
+          </div>
+          <div class="mt-5 space-y-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="badge" data-en="30 September 2024" data-hi="30 सितंबर 2024">30 September 2024</span>
+              <span class="text-xs font-medium text-slate-500" data-en="Founding Member" data-hi="संस्थापक सदस्य">Founding Member</span>
+            </div>
+            <h3 class="font-bold text-lg text-brand-navy" data-en="State Executive Committee Member (Pradesh Karya Samiti)" data-hi="प्रदेश कार्य समिति के सदस्य">State Executive Committee Member (Pradesh Karya Samiti)</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-en="Signed by Prashant Kishor, congratulating Manoj Vats Ji as a Founding Member of Jan Suraaj and appointing him as a Member of the State Working Committee (Pradesh Karya Samiti) to strengthen the campaign for systemic change in Bihar." data-hi="प्रशान्त किशोर द्वारा हस्ताक्षरित, जन सुराज के संस्थापक सदस्य के रूप में मनोज वत्स जी को बधाई देते हुए बिहार में व्यवस्था परिवर्तन के अभियान को मजबूत करने हेतु प्रदेश कार्य समिति का सदस्य नियुक्त किया गया।">
+              Signed by Prashant Kishor, congratulating Manoj Vats Ji as a Founding Member of Jan Suraaj and appointing him as a Member of the State Working Committee (Pradesh Karya Samiti) to strengthen the campaign for systemic change in Bihar.
+            </p>
+          </div>
         </article>
       </div>
     </div>
@@ -423,6 +541,12 @@
       </div>
     </div>
   </section>
+
+  <!-- Lightbox Modal for Letters -->
+  <div id="lightbox" class="fixed inset-0 z-[60] hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+    <button type="button" onclick="closeLightbox()" class="absolute top-4 right-5 text-white text-3xl font-bold hover:text-brand-yellow" aria-label="Close preview">&times;</button>
+    <img id="lightboxImg" src="" alt="Document Preview" class="max-h-[90vh] max-w-full rounded-lg shadow-2xl border border-white/20" onclick="event.stopPropagation()" />
+  </div>
 
   <!-- Footer -->
   <footer class="bg-slate-950 text-slate-400 py-10 text-sm">

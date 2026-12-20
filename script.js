@@ -25,26 +25,6 @@ mobileMenu.querySelectorAll('a').forEach((link) => {
   });
 });
 
-// On-Ground Work Filter
-const filterBtns = document.querySelectorAll('.filter-btn');
-const workCards = document.querySelectorAll('.work-card');
-
-filterBtns.forEach((btn) => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach((b) => b.classList.remove('active'));
-    btn.classList.add('active');
-
-    const filter = btn.getAttribute('data-filter');
-    workCards.forEach((card) => {
-      if (filter === 'all' || card.getAttribute('data-category') === filter) {
-        card.classList.remove('hidden');
-      } else {
-        card.classList.add('hidden');
-      }
-    });
-  });
-});
-
 // Volunteer / Grievance Tab Switch
 function selectTab(type) {
   const formType = document.getElementById('formType');
@@ -85,4 +65,21 @@ connectForm.addEventListener('submit', (e) => {
   }, 3500);
 
   connectForm.reset();
+});
+
+// Lightbox for Appointment Letters
+function openLightbox(src, alt) {
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  lightboxImg.src = src;
+  lightboxImg.alt = alt || 'Document Preview';
+  lightbox.classList.remove('hidden');
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').classList.add('hidden');
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeLightbox();
 });
