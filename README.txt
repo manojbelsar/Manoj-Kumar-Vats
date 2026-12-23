@@ -1,11 +1,9 @@
 Manoj Kumar Vats — Jan Suraaj Party Website
 ===========================================
 
-BEFORE PUBLISHING
-1. Open script.js and put the campaign WhatsApp number in WHATSAPP_NUMBER
-   (first setting in the file). Country code + number, digits only.
-   Until then the WhatsApp button is hidden and the form cannot send.
-2. Open the site, fill in the form once and check that the message arrives.
+WHATSAPP NUMBER
+Messages go to the number in WHATSAPP_NUMBER, the first setting in script.js
+(country code + number, digits only). After uploading, send one test message.
 
 UPLOADING
 Upload everything in this folder to public_html, keeping the folder structure.

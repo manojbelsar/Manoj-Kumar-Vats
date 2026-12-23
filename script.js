@@ -4,7 +4,7 @@
 // While this is empty, the WhatsApp button stays hidden and the form tells
 // visitors that it is not open yet.
 // ---------------------------------------------------------------------------
-const WHATSAPP_NUMBER = '';
+const WHATSAPP_NUMBER = '919955213154';
 
 const byId = (id) => document.getElementById(id);
 const whatsappReady = /^[1-9]\d{9,14}$/.test(WHATSAPP_NUMBER);
