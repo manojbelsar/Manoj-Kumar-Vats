@@ -165,19 +165,36 @@ if (whatsappReady) {
 const lightbox = byId('lightbox');
 const lightboxImg = byId('lightboxImg');
 const lightboxClose = byId('lightboxClose');
+const lightboxPrev = byId('lightboxPrev');
+const lightboxNext = byId('lightboxNext');
 let lastFocused = null;
+let album = [];
+let albumIndex = 0;
+
+const lightboxOpen = () => !lightbox.classList.contains('hidden');
+
+function showImage(index) {
+  albumIndex = (index + album.length) % album.length;
+  const button = album[albumIndex];
+  const text = button.querySelector('img').alt;
+  lightboxImg.src = button.dataset.full;
+  lightboxImg.alt = text;
+  byId('lightboxCaption').textContent = `${text} (${albumIndex + 1}/${album.length})`;
+}
 
 function openLightbox(button) {
   lastFocused = button;
-  lightboxImg.src = button.dataset.full;
-  lightboxImg.alt = button.querySelector('img').alt;
+  // Previous / next stay within the same group of photos
+  const group = button.closest('#bankipur, #gallery, #appointments');
+  album = [...group.querySelectorAll('[data-full]')];
+  showImage(album.indexOf(button));
   lightbox.classList.replace('hidden', 'flex');
   document.body.style.overflow = 'hidden';
   lightboxClose.focus();
 }
 
 function closeLightbox() {
-  if (lightbox.classList.contains('hidden')) return;
+  if (!lightboxOpen()) return;
   lightbox.classList.replace('flex', 'hidden');
   lightboxImg.removeAttribute('src');
   document.body.style.overflow = '';
@@ -187,19 +204,70 @@ function closeLightbox() {
 document.querySelectorAll('[data-full]').forEach((button) => {
   button.addEventListener('click', () => openLightbox(button));
 });
+lightboxClose.addEventListener('click', closeLightbox);
+lightboxPrev.addEventListener('click', () => showImage(albumIndex - 1));
+lightboxNext.addEventListener('click', () => showImage(albumIndex + 1));
 lightbox.addEventListener('click', (e) => {
-  if (e.target !== lightboxImg) closeLightbox();
+  if (e.target === lightbox) closeLightbox();
 });
+
+// Swipe left / right on phones (ignored while pinch-zoomed)
+let touchX = null;
+lightbox.addEventListener('touchstart', (e) => {
+  const zoomed = window.visualViewport && window.visualViewport.scale > 1.05;
+  touchX = e.touches.length === 1 && !zoomed ? e.touches[0].clientX : null;
+}, { passive: true });
+lightbox.addEventListener('touchend', (e) => {
+  if (touchX === null) return;
+  const moved = e.changedTouches[0].clientX - touchX;
+  touchX = null;
+  if (Math.abs(moved) > 50) showImage(albumIndex + (moved < 0 ? 1 : -1));
+}, { passive: true });
+
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeLightbox();
     setMenu(false);
   }
-  // The close button is the only control in the preview, so keep focus on it
-  if (e.key === 'Tab' && !lightbox.classList.contains('hidden')) {
+  if (!lightboxOpen()) return;
+  if (e.key === 'ArrowLeft') showImage(albumIndex - 1);
+  if (e.key === 'ArrowRight') showImage(albumIndex + 1);
+  if (e.key === 'Tab') {
+    // Keep keyboard focus inside the preview
     e.preventDefault();
-    lightboxClose.focus();
+    const controls = [lightboxClose, lightboxPrev, lightboxNext];
+    const at = controls.indexOf(document.activeElement);
+    controls[(at + (e.shiftKey ? 2 : 1)) % 3].focus();
   }
+});
+
+// ---------- Highlight the current section in the menu ----------
+const navLinks = document.querySelectorAll('header nav a, #mobileMenu a');
+const sections = [...document.querySelectorAll('main section[id]')];
+
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach((link) => {
+        if (link.hash === `#${entry.target.id}`) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach((section) => observer.observe(section));
+}
+
+// ---------- Share ----------
+byId('shareBtn').addEventListener('click', async () => {
+  const url = window.location.href.split('#')[0];
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: document.title, url });
+    } catch (e) { /* visitor closed the share menu */ }
+    return;
+  }
+  window.open(`https://wa.me/?text=${encodeURIComponent(`${document.title}\n${url}`)}`, '_blank', 'noopener');
 });
 
 // ---------- Start in the language chosen last time ----------

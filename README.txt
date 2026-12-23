@@ -24,3 +24,8 @@ the full-size preview uses assets/gallery/. The original .jpg files are kept.
 STYLES
 tailwind.css is generated. If you add new Tailwind classes, rebuild it:
   npx tailwindcss@3 -c tailwind.config.js -i tailwind.src.css -o tailwind.css --minify
+
+WEBSITE ADDRESS
+The share preview (photo shown on WhatsApp / Facebook) uses this address:
+  https://manojbelsar.github.io/Manoj-Kumar-Vats/
+If the site moves to another address, replace it everywhere in index.html.

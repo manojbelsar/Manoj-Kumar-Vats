@@ -133,3 +133,14 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
+/* Current section in the menu */
+header nav a[aria-current],
+#mobileMenu a[aria-current] {
+  color: #0f172a;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #f5c400;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
