@@ -109,3 +109,27 @@
   border-color: #f5c400;
   box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
 }
+
+/* Keep section headings clear of the sticky header */
+html {
+  scroll-padding-top: 4rem;
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #d9ad00;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
